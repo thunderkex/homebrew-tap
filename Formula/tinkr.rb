@@ -7,22 +7,22 @@ class Tinkr < Formula
   on_macos do
     on_arm do
       url "https://github.com/thunderkex/Tinkr/releases/download/v1.1.0/tinkr-1.1.0-darwin-arm64.tar.gz"
-      sha256 "54c47c11d99d32e647a76f02c0bcae0157c0419a3dca5f06795a3ddb5c6e7e83"
+      sha256 "e0793aa4f716ee430c566892a1814b5935564a0c74e4c35971ddcfc26a8896e3"
     end
     on_intel do
       url "https://github.com/thunderkex/Tinkr/releases/download/v1.1.0/tinkr-1.1.0-darwin-x64.tar.gz"
-      sha256 "2100c98a771b45f7ad31a3e57a6f0431a6f426c4ddfd62aa4422297b951b0146"
+      sha256 "30bb6b0b8cfbcbf2251fbb27f4445461889807ef72e84115946fb9030062c7bd"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/thunderkex/Tinkr/releases/download/v1.1.0/tinkr-1.1.0-linux-arm64.tar.gz"
-      sha256 "896fe92700fcec19eeca644f328b63726c0ef4cf47492a6bce6de512f9738618"
+      sha256 "45faa6e7613475246d668fdcdb1f2ffc91f3099269e772492dee5b5decd21fcf"
     end
     on_intel do
       url "https://github.com/thunderkex/Tinkr/releases/download/v1.1.0/tinkr-1.1.0-linux-x64.tar.gz"
-      sha256 "f280a486cba01ee9b5159faf04539dd27fec09f84101a50abd67d9468dbe164a"
+      sha256 "2b59cc7e8ced1bbadb1f633d3d42d0ee4b711d6eefa9f48c3d3c1c4e081f2188"
     end
   end
 
